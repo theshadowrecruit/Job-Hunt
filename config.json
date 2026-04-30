@@ -1,0 +1,124 @@
+{
+  "anthropic_api_key": "YOUR_ANTHROPIC_API_KEY_HERE",
+
+  "email": {
+    "from_address": "your.email@gmail.com",
+    "to_address":   "your.email@gmail.com",
+    "smtp_host":    "smtp.gmail.com",
+    "smtp_port":    465
+  },
+
+  "email_password": "YOUR_GMAIL_APP_PASSWORD_HERE",
+
+  "searches": [
+
+    {
+      "label":    "Control Risks – Senior Consultant",
+      "query":    "Control Risks senior consultant risk",
+      "location": "Australia",
+      "source":   "seek"
+    },
+    {
+      "label":    "Control Risks – Singapore / London",
+      "query":    "Control Risks senior consultant geopolitical",
+      "location": "Singapore",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Kroll – Risk Advisory APAC",
+      "query":    "Kroll risk advisory manager director",
+      "location": "Singapore",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Teneo – Strategy & Risk",
+      "query":    "Teneo risk advisory management consulting",
+      "location": "",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Geopolitical Risk – Australia",
+      "query":    "geopolitical risk manager senior consultant",
+      "location": "Australia",
+      "source":   "seek"
+    },
+    {
+      "label":    "Threat Intelligence Manager – Australia",
+      "query":    "threat intelligence manager director",
+      "location": "Australia",
+      "source":   "seek"
+    },
+    {
+      "label":    "Corporate Intelligence – Sydney / Melbourne",
+      "query":    "corporate intelligence security risk manager",
+      "location": "Sydney",
+      "source":   "seek"
+    },
+    {
+      "label":    "AI Policy & Government Affairs – Tech",
+      "query":    "AI policy government affairs manager Australia",
+      "location": "Australia",
+      "source":   "seek"
+    },
+    {
+      "label":    "AI Policy – Singapore / London",
+      "query":    "AI policy government affairs manager APAC",
+      "location": "Singapore",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "National Security Strategy – Consulting",
+      "query":    "national security strategy consultant cleared",
+      "location": "Australia",
+      "source":   "seek"
+    },
+    {
+      "label":    "McKinsey BCG Bain – Risk & Geopolitics",
+      "query":    "McKinsey BCG Bain risk geopolitics consultant",
+      "location": "Australia",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Political Risk Advisory",
+      "query":    "political risk advisory senior analyst manager",
+      "location": "Singapore",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Defence Strategy Consulting",
+      "query":    "defence strategy consultant senior manager NV1",
+      "location": "Australia",
+      "source":   "seek"
+    },
+    {
+      "label":    "Anduril / Palantir – Security",
+      "query":    "Anduril Palantir security intelligence manager APAC",
+      "location": "",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Airline Security Intelligence",
+      "query":    "airline aviation threat intelligence security manager",
+      "location": "",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Big 4 – Risk & National Security",
+      "query":    "Deloitte EY KPMG PwC risk national security cleared consultant",
+      "location": "Australia",
+      "source":   "seek"
+    },
+    {
+      "label":    "Sibylline / Dragonfly / Crisis24",
+      "query":    "Sibylline Dragonfly Crisis24 intelligence analyst senior",
+      "location": "",
+      "source":   "linkedin"
+    },
+    {
+      "label":    "Emerging Tech & Dual-Use Risk",
+      "query":    "emerging technology risk dual-use security manager",
+      "location": "",
+      "source":   "linkedin"
+    }
+  ]
+}
